@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fã-clube dos Minions</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@500;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="raios" aria-hidden="true"></div>
+  <header>
+    <h1>Fã-clube dos Minions</h1>
+    <p>Bello-lumi, piquitu amigo! Zumba-zumba la porta plim! Tikitá nosso mundo amareluxo, onde tudo faz ploc, pim e hahahá. Mimo banana, pula-pula sem parar, cuti-cuti no coraçón. Tchubi-dubi, fofuraia total! Poka-poka, bem-vindoca, muak muak! 🍌💛</p>
+  </header>
+  <div class="faixa" aria-hidden="true"><div>QUIZ 🍌 DIVERSÃO 🍌 FÃ-CLUBE 🍌 QUIZ 🍌 DIVERSÃO 🍌 FÃ-CLUBE 🍌</div></div>
+
+  <main>
+    <section>
+      <h2>Galeria</h2>
+      <div class="galeria">
+        <img src="dupla.png" alt="Minion ao lado de um coração escrito papoi">
+        <img src="coracao.png" alt="Dois Minions fantasiados de abelha">
+        <img src="abelhas.png" alt="Um Minion sério e outro mostrando a língua">
+      </div>
+    </section>
+    <section>
+      <h2>Quiz para fãs</h2>
+      <p id="pergunta"></p>
+      <div id="opcoes"></div>
+      <p id="resultado" aria-live="polite"></p>
+    </section>
+    <section>
+      <h2>Sobre o site</h2>
+      <p>Este é um cantinho feito para quem ama os Minions. Eu gosto deles porque são muito fofinhos, divertidos e conseguem arrancar um sorriso mesmo sem falar uma língua que a gente entenda.</p>
+      <p>Aqui você pode ver a galeria, testar o que sabe no quiz, pegar bananas no jogo e deixar um recado no mural. Fique à vontade e divirta-se! </p>
+    </section>
+    <section id="jogo">
+      <h2>Pegue as bananas</h2>
+      <p id="placar" aria-live="polite">Clique em começar. Você terá 20 segundos.</p>
+      <div id="campo"></div>
+      <button id="comecar" type="button">Começar</button>
+    </section>
+    <section id="mural">
+      <h2>Mural de recados</h2>
+      <input id="nome" placeholder="Seu nome" aria-label="Seu nome" maxlength="30">
+      <textarea id="texto" placeholder="Seu recado" aria-label="Seu recado" maxlength="200"></textarea>
+      <button id="enviar" type="button">Publicar recado</button>
+      <p id="aviso" aria-live="polite"></p>
+      <ul id="recados"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
